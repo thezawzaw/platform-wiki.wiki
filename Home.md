@@ -1,6 +1,4 @@
-# Platform Docs
-
-Welcome to Zaw's Platform Wiki & Docs
+_**Welcome to Zaw's Platform Wiki & Docs**_
 
 Documentation &amp; Wiki for Platform-specific, Linux, Containerization, and Kubernetes
 
