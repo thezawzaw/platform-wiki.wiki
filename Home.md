@@ -9,6 +9,9 @@ Wiki & Documentation for Platform-specific, SRE, Linux, Cloud-native, Containeri
 ### Containerization
  - [Containers from Scratch: Deep Dive into Container Networking](https://github.com/thezawzaw/platform-wiki/wiki/Containers-from-Scratch:-Deep-Dive-into-Container-Networking)
 
+### Kubernetes
+- [Automating TLS Cert Management with Cert‐Manager on Kubernetes](https://github.com/thezawzaw/platform-wiki/wiki/Automating-TLS-Cert-Management-with-Cert%E2%80%90Manager-on-Kubernetes)
+
 ### Logging & Monitoring
 - [Grafana Loki logging Setup and Forward logs using Promtail](Grafana-Loki-logging-Setup-and-Forward-logs-using-Promtail)
 
