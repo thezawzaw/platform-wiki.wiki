@@ -93,8 +93,3 @@ In the CI/CD automation way,
 - When a developer pushes code changes into the central Git repository, it automatically triggers the CI pipeline to build the app and run the unit tests or integration tests.
 
 - And after the CI pipeline has passed, it automatically triggers the CD pipeline to deploy the app to the server. 
-
-## Demo: Fully Automated CI/CD Pipeline using GitLab CI and Argo CD
-<img alt="k8s-gitops-cicd" src="https://github.com/user-attachments/assets/0835a564-184c-407a-916f-65c3f0a19411" />
-
-Documentation: [https://gitlab.com/zawzaw.me/k8s-gitops-airnav-dev/-/blob/main/docs/README.md](https://gitlab.com/zawzaw.me/k8s-gitops-airnav-dev/-/blob/main/docs/README.md)
