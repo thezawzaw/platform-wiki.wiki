@@ -40,7 +40,10 @@ Key ideas include:
  
   - **Monitor**:	Performance, user behavior, and system health are continuously tracked.
 
-## Continuous Integration (CI)
+## Introduction to CI and CD
+<img width="1177" height="500" alt="cicd-introduction" src="https://github.com/user-attachments/assets/a7de6f63-ca62-4e92-838a-ee9c059533dc" />
+
+### Continuous Integration (CI)
 
 **Continuous Integration (CI)** is a software development practice where developers frequently push their code changes into a central Git repository and each change triggers an automated **build** and **test** process.
 
@@ -56,7 +59,7 @@ Key Steps in CI:
  - **Test**: Automated tests like unit tests and static code analysis.
  
 
-## Continuous Delivery and Deployment (CD)
+### Continuous Delivery and Deployment (CD)
  
 **Continuous Delivery (CD)** is the practice of ensuring that the software, which has successfully passed the CI stage, is always in a deployable state. All code changes are automatically built, tested, and deployed to the staging environment.
 
@@ -68,6 +71,11 @@ The deployment to the production environment is a **manual step**, usually trigg
 
 > **Key Point**
 There is **no manual gate** between the final staging environment and production.
+
+## CI/CD Tools
+![cicd-tools](https://github.com/user-attachments/assets/22999cc8-ff03-4db2-93c8-3428719d83d7)
+
+<p style="text-align:center;">Photo Credit to ByteByteGo</p>
 
 ## Manual vs CI/CD Automation
 
