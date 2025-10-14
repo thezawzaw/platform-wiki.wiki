@@ -1,13 +1,13 @@
 Wiki & Documentation for Platform-specific, SRE, Linux, Cloud-native, Containerization, and Kubernetes.
 
-# Table of Contents
+## Table of Contents
 
-## Linux
+### Linux
  - [Speeding Up C/C++ Builds Using Ccache](Speeding-Up-C-C---Builds-Using-Ccache-(Compiler-Cache))
  - [Building a Tiny Linux System from Scratch](Building-a-Tiny-Linux-System-from-Scratch)
 
-## Containerization
+### Containerization
  - [Containers from Scratch: Deep Dive into Container Networking](https://github.com/thezawzaw/platform-wiki/wiki/Containers-from-Scratch:-Deep-Dive-into-Container-Networking)
 
-## Site Generator & Docs
+### Site Generator & Docs
  - [Creating a Book or Documentation with mdBook](Creating-a-Book-or-Documentation-with-mdBook)
