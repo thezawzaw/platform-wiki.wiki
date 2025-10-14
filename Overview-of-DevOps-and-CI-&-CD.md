@@ -2,7 +2,7 @@ This page describes overview and basics of DevOps, CI/CD automation, and how we 
 
 ## Overview of DevOps
 
-<img alt="devops-overview" src="https://assets.techrepublic.com/uploads/2023/03/Figure.B.DevOps.jpeg" />
+<img alt="devops-overview" src="https://assets.techrepublic.com/uploads/2023/03/Figure.B.DevOps.jpeg"/>
 
 DevOps a set of practices, cultural mindset, and tools that integrate and automate software development (Dev) and IT operations (Ops) teams.
 
@@ -41,7 +41,7 @@ Key ideas include:
   - **Monitor**:	Performance, user behavior, and system health are continuously tracked.
 
 ## Introduction to CI and CD
-<img width="1177" height="500" alt="cicd-introduction" src="https://github.com/user-attachments/assets/a7de6f63-ca62-4e92-838a-ee9c059533dc" />
+<img alt="cicd-introduction" src="https://github.com/user-attachments/assets/a7de6f63-ca62-4e92-838a-ee9c059533dc" />
 
 ### Continuous Integration (CI)
 
@@ -72,14 +72,12 @@ The deployment to the production environment is a **manual step**, usually trigg
 > **Key Point**
 There is **no manual gate** between the final staging environment and production.
 
-## CI/CD Tools
+## Most Used CI/CD Tools
 ![cicd-tools](https://github.com/user-attachments/assets/22999cc8-ff03-4db2-93c8-3428719d83d7)
-
-<p style="text-align:center;">Photo Credit to ByteByteGo</p>
 
 ## Manual vs CI/CD Automation
 
-<img width="707" height="637" alt="manul-vs-cicd-automation" src="https://github.com/user-attachments/assets/0b60d6d9-9adb-4d4d-81a0-4ca3d79b5acc" />
+<img alt="manul-vs-cicd-automation" src="https://github.com/user-attachments/assets/0b60d6d9-9adb-4d4d-81a0-4ca3d79b5acc" />
 
 ### Manual
 In a manual way, the developer needs to build and test the app manually. And then, the system admin or engineer needs to configure and deploy the app to the server manually.
@@ -93,6 +91,6 @@ In the CI/CD automation way,
 - And after the CI pipeline has passed, it automatically triggers the CD pipeline to deploy the app to the server. 
 
 ## Demo: Fully Automated CI/CD Pipeline using GitLab CI and Argo CD
-<img width="959" height="544" alt="k8s-gitops-cicd" src="https://github.com/user-attachments/assets/0835a564-184c-407a-916f-65c3f0a19411" />
+<img alt="k8s-gitops-cicd" src="https://github.com/user-attachments/assets/0835a564-184c-407a-916f-65c3f0a19411" />
 
 Documentation: [https://gitlab.com/zawzaw.me/k8s-gitops-airnav-dev/-/blob/main/docs/README.md](https://gitlab.com/zawzaw.me/k8s-gitops-airnav-dev/-/blob/main/docs/README.md)
