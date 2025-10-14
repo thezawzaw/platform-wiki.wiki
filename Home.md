@@ -11,7 +11,7 @@ Wiki & Documentation for Platform-specific, SRE, Linux, Cloud-native, Containeri
 
 ### Kubernetes
 - [Automating TLS Cert Management with Cert‐Manager on Kubernetes](https://github.com/thezawzaw/platform-wiki/wiki/Automating-TLS-Cert-Management-with-Cert%E2%80%90Manager-on-Kubernetes)
-- [Deploying a Remote Helm Chart with a Modified Values File from a GitOps Repository using Argo CD](https://github.com/thezawzaw/platform-wiki/wiki/Deploying-a-Remote-Helm-Chart-with-a-Modified-Values-File-from-a-GitOps-Repository-using-Argo-CD)
+- [Argo CD Multiple Sources: Deploying a remote Helm Chart with Values File from your GitOps Repository](https://github.com/thezawzaw/platform-wiki/wiki/Argo-CD-Multiple-Sources:-Deploying-a-remote-Helm-Chart-with-Values-File-from-your-GitOps-Repository)
 
 ### Logging & Monitoring
 - [Grafana Loki logging Setup and Forward logs using Promtail](Grafana-Loki-logging-Setup-and-Forward-logs-using-Promtail)
