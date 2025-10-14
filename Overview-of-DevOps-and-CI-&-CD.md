@@ -2,7 +2,7 @@ This page describes overview and basics of DevOps, CI/CD automation, and how we 
 
 ## Overview of DevOps
 
-<img alt="devops-overview" src="https://assets.techrepublic.com/uploads/2023/03/Figure.B.DevOps.jpeg"/>
+![devops-overview](https://github.com/user-attachments/assets/3d0fe45a-d53d-40ea-b2ee-26eb17cd84c4)
 
 DevOps a set of practices, cultural mindset, and tools that integrate and automate software development (Dev) and IT operations (Ops) teams.
 
