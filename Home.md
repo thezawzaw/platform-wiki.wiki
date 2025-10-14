@@ -9,5 +9,8 @@ Wiki & Documentation for Platform-specific, SRE, Linux, Cloud-native, Containeri
 ### Containerization
  - [Containers from Scratch: Deep Dive into Container Networking](https://github.com/thezawzaw/platform-wiki/wiki/Containers-from-Scratch:-Deep-Dive-into-Container-Networking)
 
+### Logging & Monitoring
+- [Grafana Loki logging Setup and Forward logs using Promtail](Grafana-Loki-logging-Setup-and-Forward-logs-using-Promtail)
+
 ### Site Generator & Docs
  - [Creating a Book or Documentation with mdBook](Creating-a-Book-or-Documentation-with-mdBook)
