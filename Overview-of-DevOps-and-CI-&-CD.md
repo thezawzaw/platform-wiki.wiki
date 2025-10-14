@@ -73,7 +73,11 @@ The deployment to the production environment is a **manual step**, usually trigg
 There is **no manual gate** between the final staging environment and production.
 
 ## Most Used CI/CD Tools
-![cicd-tools](https://github.com/user-attachments/assets/22999cc8-ff03-4db2-93c8-3428719d83d7)
+
+<figure>
+  <img src="https://github.com/user-attachments/assets/22999cc8-ff03-4db2-93c8-3428719d83d7" alt="cicd-tools">
+  <p align="center">Photo Credit to: ByteByteGo</p>
+</figure>
 
 ## Manual vs CI/CD Automation
 
