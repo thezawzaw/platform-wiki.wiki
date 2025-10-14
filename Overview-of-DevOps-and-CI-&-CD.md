@@ -2,7 +2,7 @@ This page describes overview and basics of DevOps, CI/CD automation, and how we 
 
 ## Overview of DevOps
 
-![overview-devops](https://miro.medium.com/v2/resize:fit:1400/1*JN1goL5bECwdU0JiaxBt-w.jpeg)
+<img alt="devops-overview" src="https://assets.techrepublic.com/uploads/2023/03/Figure.B.DevOps.jpeg" />
 
 DevOps a set of practices, cultural mindset, and tools that integrate and automate software development (Dev) and IT operations (Ops) teams.
 
@@ -72,3 +72,19 @@ There is **no manual gate** between the final staging environment and production
 ## Manual vs CI/CD Automation
 
 <img width="707" height="637" alt="manul-vs-cicd-automation" src="https://github.com/user-attachments/assets/0b60d6d9-9adb-4d4d-81a0-4ca3d79b5acc" />
+
+### Manual
+In a manual way, the developer needs to build and test the app manually. And then, the system admin or engineer needs to configure and deploy the app to the server manually.
+
+### CI/CD Automation
+
+In the CI/CD automation way,
+
+- When a developer pushes code changes into the central Git repository, it automatically triggers the CI pipeline to build the app and run the unit tests or integration tests.
+
+- And after the CI pipeline has passed, it automatically triggers the CD pipeline to deploy the app to the server. 
+
+## Demo: Fully Automated CI/CD Pipeline using GitLab CI and Argo CD
+<img width="959" height="544" alt="k8s-gitops-cicd" src="https://github.com/user-attachments/assets/0835a564-184c-407a-916f-65c3f0a19411" />
+
+Documentation: [https://gitlab.com/zawzaw.me/k8s-gitops-airnav-dev/-/blob/main/docs/README.md](https://gitlab.com/zawzaw.me/k8s-gitops-airnav-dev/-/blob/main/docs/README.md)
