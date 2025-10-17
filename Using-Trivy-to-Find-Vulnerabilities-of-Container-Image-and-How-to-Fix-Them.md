@@ -50,14 +50,17 @@ More details on installation on the Trivy official website: [https://trivy.dev/l
 ```sh
 trivy image --image-src {image-source} {image-name}:{tag}
 ```
-For example, Podman
-```sh
-trivy image --image-src podman localhost/podinfo-sample:latest
-```
-For example, Docker
+
+For example, _Docker_
 ```sh
 trivy image --image-src docker podinfo-sample:latest
 ```
+
+For example, _Podman_
+```sh
+trivy image --image-src podman localhost/podinfo-sample:latest
+```
+
 Example Logs
 
 ```table
