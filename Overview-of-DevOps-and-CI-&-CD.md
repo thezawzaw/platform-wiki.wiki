@@ -1,8 +1,7 @@
 This page describes overview and basics of DevOps, CI/CD automation, and how we can automate deployments using the CI/CD tools.
 
 ## Overview of DevOps
-
-![devops-overview](https://github.com/user-attachments/assets/3d0fe45a-d53d-40ea-b2ee-26eb17cd84c4)
+![devops-featured-image](https://github.com/user-attachments/assets/89cc9edc-eab7-411c-bcc3-ecdbda2124d4)
 
 DevOps a set of practices, cultural mindset, and tools that integrate and automate software development (Dev) and IT operations (Ops) teams.
 
@@ -40,12 +39,16 @@ Key ideas include:
  
   - **Monitor**:	Performance, user behavior, and system health are continuously tracked.
 
-## Introduction to CI and CD
-<img alt="cicd-introduction" src="https://github.com/user-attachments/assets/a7de6f63-ca62-4e92-838a-ee9c059533dc" />
+## Basic Concepts of CI and CD
+
+<img width="975" height="591" alt="k8s-gitops-cicd drawio" src="https://github.com/user-attachments/assets/be9c344f-b706-480c-8039-92d267ba56cb" />
+
 
 ### Continuous Integration (CI)
 
-**Continuous Integration (CI)** is a software development practice where developers frequently push their code changes into a central Git repository and each change triggers an automated **build** and **test** process.
+**Continuous Integration (CI)** is a software development practice where developers frequently push their code changes into a central Git repository, and each change triggers an automated **build** and **test** process.
+
+Most use cases are **build**, **test**, and **deploy**. But it depends on the CI pipeline configuration and what you want to do.
 
 For example,
 when a developer pushes code changes into the Git repository, CI automatially triggers building and testing the app.
