@@ -13,8 +13,8 @@ Wiki & Documentation for Platform-specific, SRE, Linux, Cloud-native, Containeri
  - [Containers from Scratch: Deep Dive into Container Networking](https://github.com/thezawzaw/platform-wiki/wiki/Containers-from-Scratch:-Deep-Dive-into-Container-Networking)
 
 ### Kubernetes
+- [Argo CD Multiple Sources: Deploying An App from Multiple Sources](https://github.com/thezawzaw/platform-wiki/wiki/Argo-CD-Multiple-Sources:-Deploying-An-App-from-Multiple-Sources)
 - [Automating TLS Cert Management with Cert‐Manager on Kubernetes](https://github.com/thezawzaw/platform-wiki/wiki/Automating-TLS-Cert-Management-with-Cert%E2%80%90Manager-on-Kubernetes)
-- [Argo CD Multiple Sources: Deploying a remote Helm Chart with Values File from your GitOps Repository](https://github.com/thezawzaw/platform-wiki/wiki/Argo-CD-Multiple-Sources:-Deploying-a-remote-Helm-Chart-with-Values-File-from-your-GitOps-Repository)
 
 ### Logging & Monitoring
 - [Grafana Loki logging Setup and Forward logs using Promtail](Grafana-Loki-logging-Setup-and-Forward-logs-using-Promtail)
