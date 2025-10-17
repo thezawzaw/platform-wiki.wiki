@@ -1,5 +1,7 @@
 This page describes how to use Trivy to scan and find vulnerability of the container image, and how to fix them.
 
+[Trivy](https://trivy.dev) is all-in-one security scanner to find vulnerabilities (CVE) & misconfigurations across code repositories, binary artifacts, container images, Kubernetes clusters, and more. We can use Trivy to scan and find vulnerabilities of the container image.
+
 ## Installation
 
 **Using the Docker container image:**
@@ -93,5 +95,11 @@ $ trivy image --image-src remote --format table docker.io/alpine:stable
 **Scan an image from the insecured remote Container registry:**
 
 ```sh
-$ trivy image --image-src remote --insecure --format table {HOST}/alpine:stable
+$ trivy image --image-src remote --insecure --format table {REGISTRY_HOST}/alpine:stable
+```
+
+**If you want to output with the JSON format:**
+
+```sh
+$ trivy image --image-src remote --insecure --format json {REGISTRY_HOST}/alpine:stable
 ```
