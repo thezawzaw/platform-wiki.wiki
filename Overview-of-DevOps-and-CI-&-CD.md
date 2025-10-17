@@ -40,9 +40,7 @@ Key ideas include:
   - **Monitor**:	Performance, user behavior, and system health are continuously tracked.
 
 ## Basic Concepts of CI and CD
-
-<img width="975" height="591" alt="k8s-gitops-cicd drawio" src="https://github.com/user-attachments/assets/be9c344f-b706-480c-8039-92d267ba56cb" />
-
+<img alt="k8s-gitops-cicd drawio" src="https://github.com/user-attachments/assets/be9c344f-b706-480c-8039-92d267ba56cb" />
 
 ### Continuous Integration (CI)
 
