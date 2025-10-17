@@ -3,8 +3,8 @@ Wiki & Documentation for Platform-specific, SRE, Linux, Cloud-native, Containeri
 ## Table of Contents
 
 ### Linux
- - [Speeding Up C/C++ Builds Using Ccache](Speeding-Up-C-C---Builds-Using-Ccache-(Compiler-Cache))
  - [Building a Tiny Linux System from Scratch](Building-a-Tiny-Linux-System-from-Scratch)
+ - [Speeding Up C/C++ Builds Using Ccache](Speeding-Up-C-C---Builds-Using-Ccache-(Compiler-Cache))
 
 ### DevOps and SRE
  - [Overview of DevOps and CI & CD Automation](https://github.com/thezawzaw/platform-wiki/wiki/Overview-of-DevOps-and-CI-&-CD-Automation)
