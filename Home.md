@@ -10,7 +10,8 @@ Wiki & Documentation for Platform-specific, SRE, Linux, Cloud-native, Containeri
  - [Overview of DevOps and CI & CD Automation](https://github.com/thezawzaw/platform-wiki/wiki/Overview-of-DevOps-and-CI-&-CD-Automation)
 
 ### Containerization
- - [Containers from Scratch: Deep Dive into Container Networking](https://github.com/thezawzaw/platform-wiki/wiki/Containers-from-Scratch:-Deep-Dive-into-Container-Networking)
+ - [A Deep Dive into Single-Host Container Networking](https://github.com/thezawzaw/platform-wiki/wiki/Containers-from-Scratch:-Deep-Dive-into-Container-Networking)
+ - [A Deep Dive into Multi-Host Container Networking (Part II)](https://www.zawzaw.blog/deep-dive-into-multi-host-container-networking)
 
 ### Kubernetes
 - [Argo CD Multiple Sources: Deploying An App from Multiple Sources](https://github.com/thezawzaw/platform-wiki/wiki/Argo-CD-Multiple-Sources:-Deploying-An-App-from-Multiple-Sources)
