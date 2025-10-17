@@ -21,7 +21,7 @@ Wiki & Documentation for Platform-specific, SRE, Linux, Cloud-native, Containeri
  - [Writing a Kubernetes Helm Chart from Scratch](https://www.zawzaw.blog/k8s-write-k8s-helm-chart)
 
 ### Security & Hardening
- - [Using Trivy to Find Vulnerabilities of Container Image and How to Fix Them](https://github.com/thezawzaw/platform-wiki/wiki/Using-Trivy-to-Find-Vulnerabilities-of-Container-Image-and-How-to-Fix-Them)
+ - [Using Trivy to Find Vulnerabilities of Container Image](https://github.com/thezawzaw/platform-wiki/wiki/Using-Trivy-to-Find-Vulnerabilities-of-Container-Image)
 
 ### Argo CD
  - [Argo CD Multiple Sources: Deploying An App from Multiple Sources](https://github.com/thezawzaw/platform-wiki/wiki/Argo-CD-Multiple-Sources:-Deploying-An-App-from-Multiple-Sources)
