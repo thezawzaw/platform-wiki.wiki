@@ -23,7 +23,7 @@ Wiki & Documentation for Platform-specific, SRE, Linux, Cloud-native, Containeri
 ### Security & Hardening
  - [Using Trivy to Find Vulnerabilities of Container Image](https://github.com/thezawzaw/platform-wiki/wiki/Using-Trivy-to-Find-Vulnerabilities-of-Container-Image)
 
-### Argo CD
+### CI/CD
  - [Argo CD Multiple Sources: Deploying An App from Multiple Sources](https://github.com/thezawzaw/platform-wiki/wiki/Argo-CD-Multiple-Sources:-Deploying-An-App-from-Multiple-Sources)
 
 ### Logging & Monitoring
@@ -37,5 +37,3 @@ Wiki & Documentation for Platform-specific, SRE, Linux, Cloud-native, Containeri
 ### Blog Posts & Articles
 
 **The ZawZaw Blog:** [https://www.zawzaw.blog](https://www.zawzaw.blog/)
-
-
