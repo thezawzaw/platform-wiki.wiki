@@ -1,7 +1,7 @@
-Documentation on Linux systems, useful tools, and configuration.
+Documentation on Linux systems, useful command-line tools, and tips.
 
  - [Speeding Up C/C++ Builds Using Ccache](Speeding-Up-C-C---Builds-Using-Ccache-(Compiler-Cache))  
-   _How to speed up compiling C/C++ code using Compiler Cache. For example, the Linux kernel and OpenWrt project._
+   _How to speed up compiling C/C++ code using Compiler Cache._
 
  - [Building a Tiny Linux System from Scratch](https://www.example.com/linux-scratch)  
-   _How to build a Linux system from scratch with the Linux kernel and BusyBox and booting in the QEMU hardware emulator_
+   _How to build a Tiny Linux system from scratch with BusyBox and booting in the QEMU emulator._
