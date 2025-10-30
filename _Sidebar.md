@@ -1,7 +1,7 @@
 # Table of Contents
 
 ### [[Home]]
-### [Linux](https://github.com/thezawzaw/platform-wiki/wiki#linux)
+### [[Linux]]
 ### [DevOps & SRE](https://github.com/thezawzaw/platform-wiki/wiki#devops--sre)
 ### [Containerization](https://github.com/thezawzaw/platform-wiki/wiki#containerization)
 ### [Kubernetes](https://github.com/thezawzaw/platform-wiki/wiki#kubernetes)
