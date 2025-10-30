@@ -30,8 +30,6 @@ Wiki & Documentation for Platform-specific, SRE, Linux, Cloud-native, Containeri
 ### Site Generator & Docs
  - [Creating a Book or Documentation with mdBook](Creating-a-Book-or-Documentation-with-mdBook)
 
-***
-
 ### Blog Posts & Articles
 
 **The ZawZaw Blog:** [https://www.zawzaw.blog](https://www.zawzaw.blog/)
