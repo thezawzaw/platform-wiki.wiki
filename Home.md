@@ -1,4 +1,4 @@
-_**Wiki & Documentation for SRE, Platform Engineering, Linux, Cloud-native, Containerization, and Kubernetes.**_
+_Wiki & Documentation for SRE, Platform Engineering, Linux, Cloud-native, Containerization, and Kubernetes._
 
 ### Linux
  - [Building a Tiny Linux System from Scratch](Building-a-Tiny-Linux-System-from-Scratch)
