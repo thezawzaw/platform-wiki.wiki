@@ -10,6 +10,8 @@
 
 ### [[Kubernetes]]
 
+### [[Continuous integration (CI)]]
+
 ### [[Continuous Delivery & Deployment (CD)]]
 
 ### [[Security & Hardening]]
