@@ -8,7 +8,7 @@
 
 ### [[Containerization]]
 
-### [Kubernetes](https://github.com/thezawzaw/platform-wiki/wiki#kubernetes)
+### [[Kubernetes]]
 
 ### [Continuous Delivery & Deployment (CD)](https://github.com/thezawzaw/platform-wiki/wiki#kubernetes)
 
