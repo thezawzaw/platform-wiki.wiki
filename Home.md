@@ -24,8 +24,8 @@ This wiki contains the following documentation and topics:
 &nbsp; _Documentation on Continuous Delivery and Deployment (CD) Tools._
 
 
-### Security & Hardening
- - [Using Trivy to Find Vulnerabilities of Container Image](https://github.com/thezawzaw/platform-wiki/wiki/Using-Trivy-to-Find-Vulnerabilities-of-Container-Image)
+### [[Security & Hardening]]
+&nbsp; _Documentation on DevSecOps, Security & Hardening._
 
 
 ### Logging & Monitoring
