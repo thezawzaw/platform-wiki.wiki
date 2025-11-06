@@ -8,7 +8,7 @@ This wiki contains the following documentation and topics:
   &nbsp; _Documentation on Linux systems, useful command-line tools, and tips._
 
 
-- ### [[DevOps & SRE]]
+- ### [[SRE & Platform Engineering]]
   &nbsp; _Documentation on DevOps, SRE, and Platform Engineering._
 
 
