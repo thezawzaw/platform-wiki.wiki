@@ -32,10 +32,6 @@ This wiki contains the following documentation and topics:
 &nbsp; _Documentation on Logging, Monitoring, and Observability._
 
 
-### Site Generator & Docs
- - [Creating a Book or Documentation with mdBook](Creating-a-Book-or-Documentation-with-mdBook)
-
-
 ### Blog Posts & Articles
 
 **The ZawZaw Blog:** [https://www.zawzaw.blog](https://www.zawzaw.blog/)
