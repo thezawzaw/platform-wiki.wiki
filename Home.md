@@ -20,6 +20,10 @@ This wiki contains the following documentation and topics:
   _Documentation on Kubernetes-related Tools, Cluster Administration, and Configuration._
 
 
+- ### [[Continuous integration (CI)]]
+  _Documentation on Continuous integration (CI) Tools and Configuration._
+
+
 - ### [[Continuous Delivery & Deployment (CD)]]
   _Documentation on Continuous Delivery and Deployment (CD) Tools._
 
