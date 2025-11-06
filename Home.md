@@ -4,8 +4,8 @@ This wiki contains the following documentation and topics:
 ### [[Linux]]
 &nbsp; _Documentation on Linux systems, useful command-line tools, and tips._
 
-### DevOps & SRE
- - [Overview of DevOps and CI & CD Automation](https://github.com/thezawzaw/platform-wiki/wiki/Overview-of-DevOps-and-CI-&-CD-Automation)
+### [[DevOps & SRE]]
+&nbsp; _Documentation on DevOps, SRE, and Platform Engineering._
 
 ### Containerization
  - [A Deep Dive into Single-Host Container Networking](https://github.com/thezawzaw/platform-wiki/wiki/Containers-from-Scratch:-Deep-Dive-into-Container-Networking)
