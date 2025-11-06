@@ -12,7 +12,7 @@
 
 ### [[Continuous Delivery & Deployment (CD)]]
 
-### [Security & Hardening](https://github.com/thezawzaw/platform-wiki/wiki#security--hardening)
+### [[Security & Hardening]]
 
 ### [Logging & Monitoring](https://github.com/thezawzaw/platform-wiki/wiki#logging--monitoring)
 
