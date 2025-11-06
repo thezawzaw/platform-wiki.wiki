@@ -7,33 +7,29 @@ This wiki contains the following documentation and topics:
 - ### [[Linux]]
   &nbsp;&nbsp; _Documentation on Linux systems, useful command-line tools, and tips._
 
-
 - ### [[SRE & Platform Engineering]]
   &nbsp;&nbsp; _Documentation on DevOps, SRE, and Platform Engineering._
-
 
 - ### [[Containerization]]
   &nbsp;&nbsp; _Documentation on Containerization and Container Networking._
 
-
 - ### [[Kubernetes]]
   &nbsp;&nbsp; _Documentation on Kubernetes-related Tools, Cluster Administration, and Configuration._
-
 
 - ### [[Continuous integration (CI)]]
   &nbsp;&nbsp; _Documentation on Continuous integration (CI) Tools and Configuration._
 
-
 - ### [[Continuous Delivery & Deployment (CD)]]
   &nbsp;&nbsp; _Documentation on Continuous Delivery and Deployment (CD) Tools._
-
 
 - ### [[Security & Hardening]]
   &nbsp;&nbsp; _Documentation on DevSecOps, Security & Hardening._
 
-
 - ### [[Logging & Monitoring]]
   &nbsp;&nbsp; _Documentation on Logging, Monitoring, and Observability._
+
+- ### [[Miscellaneous Tips & Tricks]]
+  &nbsp;&nbsp; _Documentation on Useful, Miscellaneous Tips & Tricks._
 
 ---
 
