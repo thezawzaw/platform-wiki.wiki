@@ -1,4 +1,4 @@
-This page contains how to configure Buildhah to build and push the container images in GitLab CI.
+This page contains how to configure Buildhah to build and push the container images automtically in GitLab CI.
 
 [Buildah](https://github.com/containers/buildah) is a tool that facilitates building [Open Container Initiative (OCI)](https://www.opencontainers.org/) Container images.
 
