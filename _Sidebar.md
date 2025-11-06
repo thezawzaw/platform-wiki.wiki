@@ -2,7 +2,7 @@
 
 ### [[Home]]
 ### [[Linux]]
-### [DevOps & SRE](https://github.com/thezawzaw/platform-wiki/wiki#devops--sre)
+### [[DevOps & SRE]]
 ### [Containerization](https://github.com/thezawzaw/platform-wiki/wiki#containerization)
 ### [Kubernetes](https://github.com/thezawzaw/platform-wiki/wiki#kubernetes)
 ### [Continuous Delivery & Deployment (CD)](https://github.com/thezawzaw/platform-wiki/wiki#kubernetes)
