@@ -10,9 +10,8 @@ This wiki contains the following documentation and topics:
 ### [[DevOps & SRE]]
 &nbsp; _Documentation on DevOps, SRE, and Platform Engineering._
 
-### Containerization
- - [A Deep Dive into Single-Host Container Networking](https://github.com/thezawzaw/platform-wiki/wiki/Containers-from-Scratch:-Deep-Dive-into-Container-Networking)
- - [A Deep Dive into Multi-Host Container Networking (Part II)](https://www.zawzaw.blog/deep-dive-into-multi-host-container-networking)
+### [[Containerization]]
+&nbsp; _Documentation on Containerization and Container Networking._
 
 ### Kubernetes
  - [Automating TLS Cert Management with Cert‐Manager on Kubernetes](https://github.com/thezawzaw/platform-wiki/wiki/Automating-TLS-Cert-Management-with-Cert%E2%80%90Manager-on-Kubernetes)
