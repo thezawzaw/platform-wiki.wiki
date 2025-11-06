@@ -28,8 +28,8 @@ This wiki contains the following documentation and topics:
 &nbsp; _Documentation on DevSecOps, Security & Hardening._
 
 
-### Logging & Monitoring
-- [Grafana Loki logging Setup and Forward logs using Promtail](Grafana-Loki-logging-Setup-and-Forward-logs-using-Promtail)
+### [[Logging & Monitoring]]
+&nbsp; _Documentation on Logging, Monitoring, and Observability._
 
 
 ### Site Generator & Docs
