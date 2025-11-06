@@ -4,7 +4,7 @@
 
 ### [[Linux]]
 
-### [[DevOps & SRE]]
+### [[SRE & Platform Engineering]]
 
 ### [[Containerization]]
 
