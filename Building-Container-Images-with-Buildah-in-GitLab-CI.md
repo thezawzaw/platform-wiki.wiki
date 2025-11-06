@@ -1,4 +1,4 @@
-This page contains how to configure Buildhah to build and push the container images automtically in GitLab CI.
+This page contains how to configure Buildhah to build and push the container images automatically in GitLab CI.
 
 [Buildah](https://github.com/containers/buildah) is a tool that facilitates building [Open Container Initiative (OCI)](https://www.opencontainers.org/) Container images.
 
@@ -29,9 +29,56 @@ $ buildah build -f Dockerfile -t <image-name> .
 
 ## Configuring Buildah in GitLab CI
 
-Configure a GitLab CI job to build and push the container images using Buildah.
+### Simple Usage in GitLab CI
 
-For example,
+Add a GitLab CI environment variable in the Project Settings > CI/CD > Variables to store the Docker registry host name.
+
+For Example,
+ - Key: `REGISTRY_HOST`
+ - Value: `harbor-dev-repo.example.io`
+
+Add a GitLab CI environment variable in the Project Settings > CI/CD > Variables to store the Docker registry server credentials.
+
+For Example,
+ - Key: `DOCKER_CFG`
+ - Value: `{"auths": {"harbor-dev-repo.example.io": {"auth": "emF3emF3OiRhZktyPTplcEgzWjYpcw=="}}}`
+
+Configure a GitLab CI job to build and push the Container images using Buildah.
+
+```yaml
+#
+# GitLab CI Configuration
+#
+stages:
+  - build
+
+build-image-dev:
+  stage: build
+  image: quay.io/buildah/stable
+  variables:
+    STORAGE_DRIVER: vfs
+    BUILDAH_FORMAT: docker
+    IMAGE_REPO: "${REGISTRY_HOST}/library/${CI_PROJECT_NAME}"
+    TARGET_IMAGE_TAG: "dev-test" 
+  script:
+    - echo ${DOCKER_CFG} > /home/build/config.json
+    - export REGISTRY_AUTH_FILE=/home/build/config.json
+    - echo "Building Docker container image [ $IMAGE_REPO:$TARGET_IMAGE_TAG ]..."
+    - >-
+      buildah build
+      --file ${CI_PROJECT_DIR}/Dockerfile
+      --layers
+      --cache-to ${IMAGE_REPO}/cache
+      --cache-from ${IMAGE_REPO}/cache
+      --tls-verify=false
+      --tag ${IMAGE_REPO}:${TARGET_IMAGE_TAG} .
+    - buildah push --tls-verify=false ${IMAGE_REPO}:${TARGET_IMAGE_TAG}
+    - buildah rmi -f ${IMAGE_REPO}:${TARGET_IMAGE_TAG}
+```
+
+### Add Support for Build Template for Dynamic Configuration
+
+For Example,
 
 ```yaml
 #
