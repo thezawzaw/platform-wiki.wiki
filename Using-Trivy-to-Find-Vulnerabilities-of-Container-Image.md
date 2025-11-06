@@ -41,9 +41,7 @@ sudo dnf -y install trivy
 
 More details on installation on the Trivy official website: [https://trivy.dev/latest/getting-started/installation](https://trivy.dev/latest/getting-started/installation)
 
-## How to Scan and Find Vulnerabilities
-
-### General Usage
+## General Usage
 
 **Scan an image locally with specific image source:**
 
@@ -105,4 +103,73 @@ $ trivy image --image-src remote --insecure --format table {REGISTRY_HOST}/alpin
 
 ```sh
 $ trivy image --image-src remote --insecure --format json {REGISTRY_HOST}/alpine:stable
+```
+
+## Using Trivy in GitLab CI
+
+Configure a GitLab CI job to scan and find vulnerabilities of the Container image automaticlaly.
+
+```yaml
+#
+# GitLab CI Configuration
+#
+
+#
+# Define the CI stages here.
+#
+stages:
+  - build
+  - scan
+
+# Define global variables here.
+variables:
+  IMAGE_REPO: "${REGISTRY_HOST}/library/${CI_PROJECT_NAME}"
+
+#
+# Place holder
+# Configure the "image build CI job" configuration here.
+#
+
+# Template ---> template_trivy_scan
+# to scan and find vulnerabilities of the Docker container images.
+.template_trivy_scan: &template_trivy_scan
+  stage: scan
+  image:
+    name: docker.io/aquasec/trivy:0.67.2
+    entrypoint: [""]
+  variables:
+    TRIVY_SEVERITY: "HIGH,CRITICAL"
+    TRIVY_EXIT_CODE: "1"
+    TRIVY_CACHE_DIR: "${CI_PROJECT_DIR}/.trivycache/"
+    TARGET_IMAGE_TAG: ""
+  script:
+    - echo "Scanning Docker container image [ $IMAGE_REPO:$TARGET_IMAGE_TAG ]..."
+    - trivy image --image-src remote --insecure ${IMAGE_REPO}:${TARGET_IMAGE_TAG}
+  cache:
+    paths:
+      - "${CI_PROJECT_DIR}/.trivycache/"
+
+#
+# Scan CI Job ---> trivy-scan-dev
+# to scan and find vulnerabilities of the container image in only 'develop' branch.
+#
+trivy-scan-dev:
+  <<: *template_trivy_scan
+  variables:
+    TARGET_IMAGE_TAG: "${CI_COMMIT_REF_SLUG}"
+  only:
+    refs:
+      - develop
+
+#
+# Scan CI Job ---> trivy-scan-main
+# to scan and find vulnerabilities of the container image in only 'main' branch.
+#
+trivy-scan-main:
+  <<: *template_trivy_scan
+  variables:
+    TARGET_IMAGE_TAG: "latest"
+  only:
+    refs:
+      - main
 ```
