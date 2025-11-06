@@ -5,31 +5,31 @@ Wiki & Documentation for SRE, Platform Engineering, Linux, Cloud-native, Contain
 This wiki contains the following documentation and topics:
 
 - ### [[Linux]]
-  &nbsp; _Documentation on Linux systems, useful command-line tools, and tips._
+  _Documentation on Linux systems, useful command-line tools, and tips._
 
 
 - ### [[SRE & Platform Engineering]]
-  &nbsp; _Documentation on DevOps, SRE, and Platform Engineering._
+  _Documentation on DevOps, SRE, and Platform Engineering._
 
 
 - ### [[Containerization]]
-  &nbsp; _Documentation on Containerization and Container Networking._
+  _Documentation on Containerization and Container Networking._
 
 
 - ### [[Kubernetes]]
-  &nbsp; _Documentation on Kubernetes-related Tools, Cluster Administration, and Configuration._
+  _Documentation on Kubernetes-related Tools, Cluster Administration, and Configuration._
 
 
 - ### [[Continuous Delivery & Deployment (CD)]]
-  &nbsp; _Documentation on Continuous Delivery and Deployment (CD) Tools._
+  _Documentation on Continuous Delivery and Deployment (CD) Tools._
 
 
 - ### [[Security & Hardening]]
-  &nbsp; _Documentation on DevSecOps, Security & Hardening._
+  _Documentation on DevSecOps, Security & Hardening._
 
 
 - ### [[Logging & Monitoring]]
-  &nbsp; _Documentation on Logging, Monitoring, and Observability._
+  _Documentation on Logging, Monitoring, and Observability._
 
 ---
 
