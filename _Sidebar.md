@@ -10,7 +10,7 @@
 
 ### [[Kubernetes]]
 
-### [Continuous Delivery & Deployment (CD)](https://github.com/thezawzaw/platform-wiki/wiki#kubernetes)
+### [[Continuous Delivery & Deployment (CD)]]
 
 ### [Security & Hardening](https://github.com/thezawzaw/platform-wiki/wiki#security--hardening)
 
