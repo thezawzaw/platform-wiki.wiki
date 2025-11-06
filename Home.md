@@ -20,8 +20,8 @@ This wiki contains the following documentation and topics:
 &nbsp; _Documentation on Kubernetes-related Tools, Cluster Administration, and Configuration._
 
 
-### Continuous Delivery & Deployment (CD)
- - [Argo CD Multiple Sources: Deploying An App from Multiple Sources](https://github.com/thezawzaw/platform-wiki/wiki/Argo-CD-Multiple-Sources:-Deploying-An-App-from-Multiple-Sources)
+### [[Continuous Delivery & Deployment (CD)]]
+&nbsp; _Documentation on Continuous Delivery and Deployment (CD) Tools._
 
 
 ### Security & Hardening
