@@ -14,6 +14,6 @@
 
 ### [[Security & Hardening]]
 
-### [Logging & Monitoring](https://github.com/thezawzaw/platform-wiki/wiki#logging--monitoring)
+### [[Logging & Monitoring]]
 
 ### [Site Generator & Docs](https://github.com/thezawzaw/platform-wiki/wiki#site-generator--docs)
