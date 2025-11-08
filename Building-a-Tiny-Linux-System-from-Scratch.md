@@ -1,4 +1,4 @@
-This page describes how to build a tiny Linux system from scratch with the Linux kernel & BusyBox source code and boot the system in the QEMU machine emulator.
+This page describes how to build a tiny Linux system from scratch with the [Linux kernel](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git) & [BusyBox](http://git.busybox.net/busybox) source code and boot the system in the QEMU machine emulator.
 
 ## Prequisites
 Make sure you installed the following tools on your Linux host.
