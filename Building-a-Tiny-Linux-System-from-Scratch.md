@@ -1,4 +1,4 @@
-This page describes how to build a Tiny Linux system from scratch and boot the system in the QEMU emulator.
+This page describes how to build a tiny Linux system from scratch with the Linux kernel & BusyBox source code and boot the system in the QEMU machine emulator.
 
 ## Prequisites
 Make sure you installed the following tools on your Linux host.
