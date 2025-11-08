@@ -2,37 +2,55 @@ Wiki & Documentation for SRE, Platform Engineering, Linux, Cloud-native, Contain
 
 <br>
 
-This wiki contains the following documentation and topics:
+This Wiki contains the following documentation and topics:
 
-- ### [[Linux]]
-  &nbsp;&nbsp; _Documentation on Linux systems, useful command-line tools, and tips._
+## [[Linux]]
+_Documentation on Linux systems, useful command-line tools, and tips._
 
-- ### [[SRE & Platform Engineering]]
-  &nbsp;&nbsp; _Documentation on DevOps, SRE, and Platform Engineering._
+<br>
 
-- ### [[Containerization]]
-  &nbsp;&nbsp; _Documentation on Containerization and Container Networking._
+## [[SRE & Platform Engineering]]
+_Documentation on DevOps, SRE, and Platform Engineering._
 
-- ### [[Kubernetes]]
-  &nbsp;&nbsp; _Documentation on Kubernetes-related Tools, Cluster Administration, and Configuration._
+<br>
 
-- ### [[Continuous integration (CI)]]
-  &nbsp;&nbsp; _Documentation on Continuous integration (CI) Tools and Configuration._
+## [[Containerization]]
+_Documentation on Containerization and Container Networking._
 
-- ### [[Continuous Delivery & Deployment (CD)]]
-  &nbsp;&nbsp; _Documentation on Continuous Delivery and Deployment (CD) Tools._
+<br>
 
-- ### [[Security & Hardening]]
-  &nbsp;&nbsp; _Documentation on DevSecOps, Security & Hardening._
+## [[Kubernetes]]
+_Documentation on Kubernetes-related Tools, Cluster Administration, and Configuration._
 
-- ### [[Logging & Monitoring]]
-  &nbsp;&nbsp; _Documentation on Logging, Monitoring, and Observability._
+<br>
 
-- ### [[Miscellaneous Tips & Tricks]]
-  &nbsp;&nbsp; _Documentation on Useful, Miscellaneous Tips & Tricks._
+## [[Continuous integration (CI)]]
+_Documentation on Continuous integration (CI) Tools and Configuration._
 
----
+<br>
+
+## [[Continuous Delivery & Deployment (CD)]]
+_Documentation on Continuous Delivery and Deployment (CD) Tools._
+
+<br>
+
+## [[Security & Hardening]]
+_Documentation on DevSecOps, Security & Hardening._
+
+<br>
+
+## [[Logging & Monitoring]]
+_Documentation on Logging, Monitoring, and Observability._
+
+<br>
+
+## [[Miscellaneous Tips & Tricks]]
+_Documentation on Useful, Miscellaneous Tips & Tricks._
+
+<br>
+
+***
 
 #### Blog Posts & Articles
 
-Read more in-depth articles and blog posts on The ZawZaw Blog: [https://www.zawzaw.blog](https://www.zawzaw.blog/)
+Blog posts and articles provide beginner-friendly, more detailed, and in-depth guides. Read more on The ZawZaw Blog [https://www.zawzaw.blog](https://www.zawzaw.blog/)
