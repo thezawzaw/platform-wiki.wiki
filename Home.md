@@ -2,69 +2,53 @@ The platform wiki is for references and guides on SRE, platform engineering, Lin
 
 ***
 
-### [[Linux]]
+## [[Linux]]
 _Documentation on Linux systems, useful command-line tools, and tips._
 
 <br>
 
-***
-
-### [[SRE & Platform Engineering]]
+## [[SRE & Platform Engineering]]
 _Documentation on DevOps, SRE, and Platform Engineering._
 
 <br>
 
-***
-
-### [[Containerization]]
+## [[Containerization]]
 _Documentation on Containerization and Container Networking._
 
 <br>
 
-***
-
-### [[Kubernetes]]
+## [[Kubernetes]]
 _Documentation on Kubernetes-related Tools, Cluster Administration, and Configuration._
 
 <br>
 
-***
-
-### [[Continuous integration (CI)]]
+## [[Continuous integration (CI)]]
 _Documentation on Continuous integration (CI) Tools and Configuration._
 
 <br>
 
-***
-
-### [[Continuous Delivery & Deployment (CD)]]
+## [[Continuous Delivery & Deployment (CD)]]
 _Documentation on Continuous Delivery and Deployment (CD) Tools._
 
 <br>
 
-***
-
-### [[Security & Hardening]]
+## [[Security & Hardening]]
 _Documentation on DevSecOps, Security & Hardening._
 
 <br>
 
-***
-
-### [[Logging & Monitoring]]
+## [[Logging & Monitoring]]
 _Documentation on Logging, Monitoring, and Observability._
 
 <br>
 
-***
-
-### [[Miscellaneous Tips & Tricks]]
+## [[Miscellaneous Tips & Tricks]]
 _Documentation on Useful, Miscellaneous Tips & Tricks._
 
-<br><br>
+<br>
 
 ***
 
 ### Blog Posts & Articles
 
-Blog posts and articles provide beginner-friendly, more detailed, and in-depth guides. Read more on The ZawZaw Blog [https://www.zawzaw.blog](https://www.zawzaw.blog/)
+Blog posts and articles provide beginner-friendly, more detailed, and in-depth guides. Read more on The ZawZaw Blog [https://www.zawzaw.blog](https://www.zawzaw.blog)
