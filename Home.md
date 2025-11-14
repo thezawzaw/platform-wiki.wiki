@@ -1,6 +1,5 @@
 The platform wiki is for references and guides on SRE, platform engineering, Linux, cloud-native, containerization, and Kubernetes. For details, please see the following topics.
-
-***
+<br>
 
 ## [[Linux]]
 _Documentation on Linux systems, useful command-line tools, and tips._
