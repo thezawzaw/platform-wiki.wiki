@@ -1,5 +1,6 @@
-The platform wiki is for references and guides on SRE, Platform Engineering, Linux, Cloud-native, Containerization, and Kubernetes. For details, please see the following specific topics.
+The platform wiki is for _references and short, to-the-point guides only_ on SRE, Platform Engineering, Linux, Cloud-native, Containerization, and Kubernetes. For beginner-friendly, more detailed, and in-depth guides, read more on [https://www.zawzaw.blog](https://www.zawzaw.blog).
 
+To explore this wiki, please see the following specific topics.
 
 ## [[Linux]]
 _Documentation and Guides on Linux systems, networking, useful command-line tools, and tips._
@@ -49,4 +50,5 @@ _Documentation and Guides on a collection of useful, miscellaneous tips, tricks,
 ***
 
 ### Blog Posts & Articles
+
 Blog posts and articles provide beginner-friendly, more detailed, and in-depth guides. Read more on The ZawZaw Blog [https://www.zawzaw.blog](https://www.zawzaw.blog)
