@@ -1,4 +1,4 @@
-The platform wiki is for _references and short, to-the-point guides only_ on SRE, Platform Engineering, Linux, Cloud-native, Containerization, and Kubernetes. For beginner-friendly, more detailed, and in-depth guides, read more on [https://www.zawzaw.blog](https://www.zawzaw.blog).
+The platform wiki is for _references and short, to-the-point guides only_ on SRE, Platform Engineering, Linux, Cloud-native, Containerization, and Kubernetes.
 
 To explore this wiki, please see the following specific topics.
 
