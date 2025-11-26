@@ -76,7 +76,7 @@ build-image-dev:
     - buildah rmi -f ${IMAGE_REPO}:${TARGET_IMAGE_TAG}
 ```
 
-### Add Support for Build Template for Dynamic Configuration
+### Configure GitLab CI Template for Dynamic Configuration
 
 For Example,
 
@@ -90,6 +90,7 @@ For Example,
 #
 stages:
   - build
+  - scan
 
 # Define global variables here.
 variables:
@@ -107,7 +108,6 @@ variables:
   stage: build
   image: quay.io/buildah/stable
   variables:
-    STORAGE_DRIVER: vfs
     BUILDAH_FORMAT: docker
     TARGET_IMAGE_TAG: ""
   script:
@@ -125,6 +125,31 @@ variables:
     - buildah push --tls-verify=false ${IMAGE_REPO}:${TARGET_IMAGE_TAG}
     - buildah rmi -f ${IMAGE_REPO}:${TARGET_IMAGE_TAG}
 
+# Template ---> template_trivy_scan
+# to scan and find vulnerabilities of the Docker container images.
+.template_trivy_scan: &template_trivy_scan
+  stage: scan
+  image:
+    name: docker.io/aquasec/trivy:0.67.2
+    entrypoint: [""]
+  variables:
+    TRIVY_SEVERITY: "HIGH,CRITICAL"
+    TRIVY_EXIT_CODE: "1"
+    TARGET_IMAGE_TAG: ""
+  script:
+    - echo "Scanning Docker container image [ $IMAGE_REPO:$TARGET_IMAGE_TAG ]..."
+    - >-
+      trivy --cache-dir "${CI_PROJECT_DIR}/trivy/"
+      image
+      --image-src remote
+      --insecure ${IMAGE_REPO}:${TARGET_IMAGE_TAG}
+  cache:
+    key: trivy-cache
+    paths:
+      - "${CI_PROJECT_DIR}/trivy/"
+  when: manual
+
+
 ##########################################################################################
 #                                                                                        #
 # GitLab CI Jobs                                                                         #
@@ -133,25 +158,67 @@ variables:
 
 #
 # Build CI Job ---> build-image-dev
-# to build the Docker container image with the Git branch name as image tag name in only 'develop' branch.
+# to build the Docker container image with the Git branch name as image tag name when you push changes into the 'develop' branch.
 #
 build-image-dev:
   <<: *template_build
   variables:
     TARGET_IMAGE_TAG: "${CI_COMMIT_REF_SLUG}"
-  only:
-    refs:
-      - develop
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "develop"'
 
 #
 # Build CI Job ---> build-image-main
-# to build the Docker container image with latest image tag name in only 'main' branch.
+# to build the Docker container image with latest image tag name when you push changes into the 'main' branch.
 #
 build-image-main:
   <<: *template_build
   variables:
     TARGET_IMAGE_TAG: "latest"
-  only:
-    refs:
-      - main
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+
+#
+# Build CI Job ---> build-image-tag
+# to build the Docker container image with the Git tag name as image tag when you create a Git tag.
+#
+build-image-tag:
+  <<: *template_build
+  variables:
+    TARGET_IMAGE_TAG: "${CI_COMMIT_TAG}"
+  rules:
+    - if: "$CI_COMMIT_TAG"
+
+#
+# Scan CI Job ---> trivy-scan-dev
+# to scan and find vulnerabilities of the Docker container image when you push changes into the 'develop' branch.
+#
+trivy-scan-dev:
+  <<: *template_trivy_scan
+  variables:
+    TARGET_IMAGE_TAG: "${CI_COMMIT_REF_SLUG}"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "develop"'
+
+#
+# Scan CI Job ---> trivy-scan-main
+# to scan and find vulnerabilities of the Docker container image when push changes into the 'main' branch.
+#
+trivy-scan-main:
+  <<: *template_trivy_scan
+  variables:
+    TARGET_IMAGE_TAG: "latest"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+
+#
+# Scan CI Job ---> trivy-scan-tag
+# to scan and find vulnerabilities of the Docker container image when you create a Git tag.
+#
+trivy-scan-tag:
+  <<: *template_trivy_scan
+  variables:
+    TARGET_IMAGE_TAG: "${CI_COMMIT_TAG}"
+  rules:
+    - if: "$CI_COMMIT_TAG"
 ```
