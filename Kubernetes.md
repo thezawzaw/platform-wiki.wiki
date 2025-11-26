@@ -19,5 +19,3 @@ _How to setup and bootstrap the multi-node K3s cluster and how to configure auto
 
 ### [Writing a Kubernetes Helm Chart from Scratch](https://www.zawzaw.blog/k8s-write-k8s-helm-chart)
 _How to write a simple Helm Chart step by step for an application to deploy on Kubernetes and how to debug Helm templates locally._
-
----
