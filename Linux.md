@@ -1,4 +1,4 @@
-**Guides and references on Linux systems, networking, useful command-line tools, and tips.**
+Guides and references on Linux systems, networking, useful command-line tools, and tips.
 
 ---
 
