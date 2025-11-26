@@ -1,6 +1,5 @@
 Guides and references on Containerization or OS-level Virtualization and Container networking.
 
-***
 
 ## [[Containers from Scratch: Deep Dive into Container Networking]]
 _How Single-Host Container Networking at the Underlying Layer and How to run Containers from Scratch._
