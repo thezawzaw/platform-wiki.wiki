@@ -1,4 +1,6 @@
-The Argo CD Image Updater is a tool that is automatically checking and updating new versions of the container images of the applications that are deployed and managed by Argo CD.
+This page describe how to set up and configure Argo CD Image Updater for checking and updating the Container images of the Argo CD-managed applications.
+
+The Argo CD Image Updater is a tool that is automatically checking and updating new versions of the Container images of the applications that are deployed and managed by Argo CD.
 
 Documentation: [https://argocd-image-updater.readthedocs.io/en/stable/](https://argocd-image-updater.readthedocs.io/en/stable/)
 
