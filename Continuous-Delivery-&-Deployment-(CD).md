@@ -1,6 +1,6 @@
 Guides and references on configuring and using Continuous Delivery and Deployment (CD) tools and useful tips.
 
-### [[Configuring Argo CD Image Updater]]  
+### [[Installing and Configuring Argo CD Image Updater]]  
 _How to set up and configure Argo CD Image Updater for checking and updating the Container images of the Argo CD-managed applications._
 
 ### [[Argo CD Multiple Sources: Deploying An App from Multiple Sources]]  
