@@ -1,15 +1,13 @@
 ![gitops-argocd-featured-image](https://raw.githubusercontent.com/thezawzaw/kubernetes-gitops-guide/refs/heads/main/docs/images/img_k8s_gitops_cicd_drawio.png)
 
-This page describes how to set up and configure Argo CD Image Updater for checking and updating the Container images of the Argo CD-managed applications.
-
-The Argo CD Image Updater is a tool that is automatically checking and updating new versions of the Container images of the applications that are deployed and managed by Argo CD.
+This page describes how to set up and configure Argo CD Image Updater on Kubernetes.  **The Argo CD Image Updater** is a tool that is automatically checking and updating new versions of the Container images of the apps that are deployed and managed by Argo CD.
 
 Documentation: [https://argocd-image-updater.readthedocs.io/en/stable/](https://argocd-image-updater.readthedocs.io/en/stable/)
 
 ## Example Use Case
 
  - When a developer pushes the changes into the Git repository of the application source code, CI builds and pushes the container image to the container registry server.
- - Then, you need to restart the Kubernetes pod or update the image tag manually. That's why we need to use Argo CD Image Updater to check and update automatically the container image of the application.
+ - Then, you need to restart the Kubernetes pod or update the image tag manually. Instead of updating manually, Argo CD Image Updater checks and updates automatically new versions of the container image of the app.
 
 ## Installation
 
