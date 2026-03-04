@@ -1,5 +1,7 @@
 Guides and references on a collection of useful, miscellaneous tips, tricks, and techniques and efficiency hacks about various technologies and tools.
 
+***
+
 ### Enable/Disable IPv4 Packet Forwarding
 
 ```sh  
@@ -18,6 +20,8 @@ To apply the changes:
 $ sudo sysctl -p /etc/sysctl.conf
 ```
 
+***
+
 ### Create a Docker Registry Secret with kubectl (Dry Run)
 
 ```sh
@@ -28,6 +32,8 @@ $ kubectl create secret docker-registry secret-harbor-io \
   --docker-password=<your-password> \
   --dry-run=client -o yaml
 ```
+
+***
 
 ### Enable/Disable TLS Verification for Insecured Registry in K3s
 
@@ -44,7 +50,9 @@ configs:
       insecure_skip_verify: true
 ```
 
-## Enable/Disable TLS Verification for Insecured Registry in the Argo CD Image Updater
+***
+
+### Enable/Disable TLS Verification for Insecured Registry in the Argo CD Image Updater
 
 Edite the ConfigMap **argocd-image-updater-config** file in the **argocd** namespace.
 
