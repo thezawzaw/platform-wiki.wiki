@@ -2,7 +2,6 @@ Guides and references on Linux systems, networking, useful command-line tools, a
 
 ***
 
-#### ▸ [[Speeding Up C and Cpp Builds Using Ccache]]
+- **[[Speeding Up C and Cpp Builds Using Ccache]]**
 
-#### ▸ [[Building a Tiny Linux System from Scratch]]  
-
+- **[[Building a Tiny Linux System from Scratch]]**
