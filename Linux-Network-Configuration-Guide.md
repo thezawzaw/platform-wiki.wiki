@@ -29,6 +29,8 @@ $ sudo systemctl reload NetworkManager
 $ sudo systemctl restart NetworkManager
 ```
 
+---
+
 ## Check the current DNS IP addresses of a Linux system
 
 Using the resolvectl command:
