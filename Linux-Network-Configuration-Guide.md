@@ -1,4 +1,4 @@
-## Configure Static IP address and DNS using `nmcli`
+## Configure a Static IP address and DNS using `nmcli`
 
 Modify the connection to use a manual IPv4 method:
 ```sh
@@ -27,4 +27,21 @@ $ sudo systemctl reload NetworkManager
 (or)
 ```sh
 $ sudo systemctl restart NetworkManager
+```
+
+## Check the current DNS IP addresses of a Linux system
+
+Using the resolvectl command:
+```sh
+$ resolvectl status
+```
+
+(or) Using the nmcli command:
+```sh
+$ nmcli device show <eth0> | grep IP4.DNS
+```
+
+(or) Checking the /etc/resolv.conf file with cat
+```sh
+$ cat /etc/resolv.conf
 ```
