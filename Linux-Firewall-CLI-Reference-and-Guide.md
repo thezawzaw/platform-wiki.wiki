@@ -1,4 +1,4 @@
-## Using the firewall-cmd on RedHat-based systems
+## Using the `firewall-cmd` CLI on RedHat-based systems
 
 List or check all active rules:
 ```sh
@@ -33,4 +33,68 @@ Add the subnets to firewalld's trusted zone:
 ```sh
 sudo firewall-cmd --permanent --zone=trusted --add-source=10.42.0.0/16
 sudo firewall-cmd --permanent --zone=trusted --add-source=10.43.0.0/16
+```
+
+***
+
+## Using the `ufw` CLI on Debian-based systems
+
+Enable and Disable:
+```sh
+$ sudo ufw disable
+$ sudo ufw enable
+```
+
+Using IPv6:
+```sh
+$ File Path: /etc/default/ufw
+$ Configuration: IPV6=yes
+```
+
+Set Up Defaults:
+```sh
+$ sudo ufw default allow incoming
+$ sudo ufw default allow outgoing
+```
+
+Allow Incoming Connections:
+```sh
+$ sudo ufw allow ssh
+$ sudo ufw allow 2222/tcp
+```
+
+Examples:
+```sh
+$ sudo ufw allow www
+$ sudo ufw allow 80/tcp
+$ sudo ufw allow ftp 
+$ sudo ufw allow 21/tcp
+```
+For UDP:
+```sh
+$ sudo ufw allow 21/udp
+$ sudo ufw allow 80/udp
+
+Allow Incoming Connections with Specific IP Address:
+
+Examples:
+```sh
+$ sudo ufw allow from 10.1.1.231 to any port 443 proto tcp
+$ sudo ufw allow from 10.1.1.0/8 to any port 53 proto udp
+```
+
+Port Ranges:
+```sg
+$ sudo ufw allow 1000:2000/tcp
+$ sudo ufw allow from 192.168.255.255
+```
+
+Check Firewall Status:
+```
+$ sudo ufw status
+```
+
+Check Firewall Rules Status:
+```
+$ sudo ufw status numbered
 ```
