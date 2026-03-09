@@ -7,7 +7,7 @@ $ nmcli con mod <eth0> ipv4.method manual
 
 Set the IP address and subnet mask:
 ```sh
-$ nmcli con mod <eth0> ipv4.addresses 192.168.1.100/24
+$ nmcli con mod <eth0> ipv4.addresses 192.168.x.x/24
 ```
 
 Set the Gateway:
