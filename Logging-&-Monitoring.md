@@ -2,4 +2,4 @@ Guides and references on logging, monitoring, and observability, and setting up 
 
 ***
 
-#### ▸ [[Grafana Loki logging Setup and Forward logs using Promtail]]
+ - **[[Grafana Loki logging Setup and Forward logs using Promtail]]**
