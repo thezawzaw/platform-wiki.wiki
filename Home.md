@@ -1,4 +1,4 @@
-The Platform Wiki is for **references, short, to-the-point guides, and notes only** on SRE, Platform Engineering, Linux, CI/CD, Containerization, Kubernetes, and Miscellaneous topics.
+The Platform Wiki is for **only references, short, to-the-point guides, and gists** on SRE, Platform Engineering, Linux, CI/CD, Containerization, Kubernetes, and Miscellaneous topics.
 
 ## [[Linux]]  
 _Guides and references on Linux systems, networking, useful command-line tools, and tips._
