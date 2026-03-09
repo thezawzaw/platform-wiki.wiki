@@ -2,4 +2,4 @@ Guides and references on DevOps practices, Site Reliability Engineering (SRE), a
 
 ***
 
-#### ▸ [[Overview of DevOps and CI & CD Automation]]
+ - **[[Overview of DevOps and CI & CD Automation]]**
