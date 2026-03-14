@@ -1,7 +1,8 @@
 Guides and references on Containerization or OS-level Virtualization and Container networking.
 
-***
+---
 
- - **[[Docker Configuration Samples]]**
+#### &emsp; [[Misc Docker Configuration Samples]]
 
- - **[[Deep Dive into Single‐Host Container Networking]]**
+#### &emsp; [[Deep Dive into Single‐Host Container Networking]]
+
