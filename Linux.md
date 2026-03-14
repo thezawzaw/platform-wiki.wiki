@@ -2,10 +2,10 @@ Guides and references on Linux systems, networking, useful command-line tools, a
 
 ---
 
-#### &emsp; [[Linux Network Configuration Guide]]
+#### [[Linux Network Configuration Guide]]
 
-#### &emsp; [[Linux Firewall CLI Reference and Guide]]
+#### [[Linux Firewall CLI Reference and Guide]]
 
-#### &emsp; [[Speeding Up C and Cpp Builds Using Ccache]]
+#### [[Speeding Up C and Cpp Builds Using Ccache]]
 
-#### &emsp; [[Building a Tiny Linux System from Scratch]]
+#### [[Building a Tiny Linux System from Scratch]]
