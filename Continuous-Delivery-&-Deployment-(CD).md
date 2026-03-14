@@ -2,6 +2,7 @@ Guides and references on configuring and using Continuous Delivery and Deploymen
 
 ---
 
-#### [[Installing and Configuring Argo CD Image Updater]]
+**[[Installing and Configuring Argo CD Image Updater]]**
 
-#### [[Deploying An App from Multi Sources using Argo CD Multiple Sources]]
+**[[Deploying An App from Multi Sources using Argo CD Multiple Sources]]**
+
