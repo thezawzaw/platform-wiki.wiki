@@ -2,20 +2,18 @@
 
 ### [[Home]]
 
-### [[Linux]]
+### [Linux](https://github.com/thezawzaw/platform-wiki/wiki#linux)
 
-### [[SRE & Platform Engineering]]
+### [Containerization](https://github.com/thezawzaw/platform-wiki/wiki#containerization)
 
-### [[Containerization]]
+### [Kubernetes](https://github.com/thezawzaw/platform-wiki/wiki#kubernetes)
 
-### [[Kubernetes]]
+### [Continuous integration (CI)](https://github.com/thezawzaw/platform-wiki/wiki#continuous-integration-ci)
 
-### [[Continuous integration (CI)]]
+### [Continuous Delivery & Deployment (CD)](https://github.com/thezawzaw/platform-wiki/wiki#continuous-delivery--deployment-cd)
 
-### [[Continuous Delivery & Deployment (CD)]]
+### [Security & Hardening](https://github.com/thezawzaw/platform-wiki/wiki#security--hardening)
 
-### [[Security & Hardening]]
+### [Logging & Monitoring](https://github.com/thezawzaw/platform-wiki/wiki#logging--monitoring)
 
-### [[Logging & Monitoring]]
-
-### [[Miscellaneous Tips & Tricks]]
+### [Tips & Tricks and Others](https://github.com/thezawzaw/platform-wiki/wiki#tips--tricks-and-others)
