@@ -40,6 +40,6 @@ The Platform Wiki is for **only references, short, to-the-point guides, and gist
  - **[[Grafana Loki logging Setup and Forward logs using Promtail]]**
 <br>
 
-## Tips & Tricks
+## Tips & Tricks and Others
 
  - **[[Miscellaneous Tips & Tricks]]**
